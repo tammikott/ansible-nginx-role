@@ -8,7 +8,7 @@
     - role: ../roles/nginx
       vars:
         environment: "development"
-        server_name: "dev.example.local"
+        server_name: "dev.ottmatt.ee"
         debug_mode: true
         max_connections: 100
         site_color: "#FFA500"  # Orange

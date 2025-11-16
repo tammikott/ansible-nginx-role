@@ -8,7 +8,7 @@
     - role: ../roles/nginx
       vars:
         environment: "staging"
-        server_name: "staging.example.com"
+        server_name: "mattias.admin.com"
         debug_mode: true
         max_connections: 500
         site_color: "#FFFF00"  # Yellow
