@@ -1,0 +1,42 @@
+# Ansible specific
+*.retry
+.vault_pass
+.vault_pass.txt
+ansible-vault-*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.bak
+*.backup
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-*
+
+# OS specific
+ehthumbs.db
+[Tt]humbs.db
+
+# Ansible roles
+/test*
+/tests*

@@ -1,0 +1,13 @@
+all:
+  children:
+    webservers:
+      hosts:
+        dev-web:
+          ansible_host: localhost
+          ansible_connection: local
+          environment: development
+          
+        staging-web:
+          ansible_host: localhost
+          ansible_connection: local
+          environment: staging

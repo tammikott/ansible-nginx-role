@@ -1,0 +1,15 @@
+---
+- name: Deploy Staging Environment
+  hosts: staging-web
+  become: yes
+  gather_facts: yes
+  
+  roles:
+    - role: ../roles/nginx
+      vars:
+        environment: "staging"
+        server_name: "staging.example.com"
+        debug_mode: true
+        max_connections: 500
+        site_color: "#FFFF00"  # Yellow
+        nginx_port: 8080
